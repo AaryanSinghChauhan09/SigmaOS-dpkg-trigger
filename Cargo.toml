@@ -1,0 +1,17 @@
+[package]
+name = "sigmaos-dpkg-trigger"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "dpkg-trigger-compatible explicit trigger activation utility"
+
+[lib]
+name = "sigmaos_dpkg_trigger"
+path = "src/lib.rs"
+
+[[bin]]
+name = "dpkg-trigger"
+path = "src/main.rs"
+
+[dev-dependencies]
+tempfile = "3"
