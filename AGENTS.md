@@ -31,3 +31,7 @@ cargo fmt --check
   divergences: multi-entry order is insertion order (real uses internal
   hash order); --no-act validates without writing (real segfaults);
   DPKG_MAINTSCRIPT_PACKAGE accepted as awaiter fallback.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-dpkg-trigger-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
