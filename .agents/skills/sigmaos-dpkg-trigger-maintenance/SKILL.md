@@ -1,6 +1,6 @@
 ---
 name: sigmaos-dpkg-trigger-maintenance
-description: Maintain SigmaOS-dpkg-trigger (system): dpkg-trigger-compatible binary control file generator
+description: "Maintain SigmaOS-dpkg-trigger (system): dpkg-trigger-compatible binary control file generator"
 ---
 
 # SigmaOS-dpkg-trigger Maintenance & Parity Skill
