@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-dpkg-trigger` code, tests, manifests,
 | **Category** | Package Management |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "dpkg-trigger", "sigmaos-dpkg-trigger" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Faithful port of dpkg-trigger 1.22.x
+- **Maturity:** Production-ready for supported option surface
+- **Test Evidence:** 8 cargo tests + differential-verified vs real dpkg-trigger 1.22.x
+- **Next Milestone:** Track upstream dpkg changes; extend coverage if new options land
+- **CI Workflows:** .github/workflows/ci.yml
+- **Git State:** `main` @ 57afe3e clean, pushed
 
 ## 3. Rules & Guidelines
 
