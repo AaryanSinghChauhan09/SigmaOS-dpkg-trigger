@@ -6,7 +6,7 @@ dpkg-trigger-compatible binary control file generator
 
 SigmaOS-dpkg-trigger is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `dpkg-trigger` `sigmaos-dpkg-trigger`
+**Provides:** `dpkg-trigger`, `sigmaos-dpkg-trigger`
 
 **Depends on:** (none)
 
