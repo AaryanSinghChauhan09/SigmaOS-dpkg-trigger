@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  dpkg-trigger  sigmaos-dpkg-trigger
+- Provides:  `dpkg-trigger`, `sigmaos-dpkg-trigger`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
