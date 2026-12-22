@@ -3,7 +3,7 @@ name = "sigmaos-dpkg-trigger"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "dpkg-trigger-compatible explicit trigger activation utility"
+description = "dpkg-trigger-compatible binary control file generator"
 
 [lib]
 name = "sigmaos_dpkg_trigger"
