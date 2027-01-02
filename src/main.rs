@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! dpkg-trigger CLI — dpkg-trigger-compatible interface.
 
 use sigmaos_dpkg_trigger::{self as so, Await, Failure, Options};
