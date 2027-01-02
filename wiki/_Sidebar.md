@@ -1,6 +1,7 @@
 ## SigmaOS-dpkg-trigger
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-dpkg-trigger — Development Plan
 - [dpkg-trigger_Wiki](dpkg-trigger_Wiki.md) — SigmaOS-dpkg-trigger Component Wiki
 
 ## Fleet
