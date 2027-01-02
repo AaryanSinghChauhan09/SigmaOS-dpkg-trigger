@@ -1,0 +1,1 @@
+**SigmaOS-dpkg-trigger** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-trigger) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-dpkg-trigger/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
